@@ -31,9 +31,11 @@ The portfolio presents Subradeep's professional profile, technical skills, proje
 
 | Project | Summary | Technologies |
 | --- | --- | --- |
-| [Hybrid IRCTC Bot-Detection & Train Search App](https://github.com/trek2terminal/IRCTC_Bot_Detection_And_Demand_Prediction) | Behavioral bot detection and train-demand prediction interface | Python, TensorFlow, scikit-learn, Flask, Docker, Nginx |
-| Higher-Order Chebyshev Filter (MZI) | Research project covering silicon photonics design, simulation, layout, and fabrication-aware validation | Lumerical FDTD, KLayout, MATLAB, Python |
-| [Secure Online Exam Management System](https://github.com/trek2terminal/exam_system) | Secure exam workflows with registration, timed sessions, auto-grading, and administration | Python, Flask, React, Vite, SQLAlchemy, Nginx |
+| Field Operations Analytics Tools | Excel/CSV reports converted into KPIs, charts, and data comparison tools | JavaScript, Chart.js, SheetJS |
+| Attendance, Leave & Payroll ERP | Client project for attendance, leave, payroll, and notification workflows | Node.js, PostgreSQL, PWA |
+| [Online Examination System](https://github.com/trek2terminal/exam_system) | Timed tests, CSRF protection, real-time proctoring, and PDF reports | Flask, SQLAlchemy, Socket.IO |
+| [Bot Detection & Train Search Prototype](https://github.com/trek2terminal/IRCTC_Bot_Detection_And_Demand_Prediction) | CAPTCHA and behavioural-signal bot detection with train-search forecasting features | TensorFlow, Flask |
+| Higher-Order Chebyshev Filter | 7th-order Mach-Zehnder filter research and fabrication-aware analysis | Lumerical, KLayout, SOI/EBL, Monte Carlo analysis |
 
 ## Technology Stack
 
@@ -42,7 +44,6 @@ The portfolio presents Subradeep's professional profile, technical skills, proje
 - Vanilla JavaScript
 - GitHub REST API
 - Google Fonts
-- html2pdf.js
 - Plausible Analytics
 - Formspree
 
@@ -131,7 +132,6 @@ Behavioral features are implemented in `main.js`, including:
 - Animated counters and role rotation
 - Section reveal and active navigation
 - Mobile accordions and swipe rails
-- Resume modal
 - Copy-to-clipboard actions
 - GitHub statistics
 - Form submission handling

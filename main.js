@@ -305,12 +305,7 @@ function startRotation() {
   roleRotationStarted = true;
 
   const roles = [
-    'Technical Project Coordinator',
-    'ML Systems Builder',
-    'Data Science Practitioner',
-    'HPC-AI Graduate',
-    'Python + TensorFlow Developer',
-    'Research-to-Delivery Thinker'
+    'Project Coordinator | Smart Metering | Python & ML'
   ];
   const role = document.getElementById('rotating-role');
   if (!role || prefersReducedMotion) return;
@@ -808,72 +803,6 @@ function refreshOpenNotes() {
   });
 }
 
-function initResumeModal() {
-  const resumeButtons = document.querySelectorAll('.btn-nav-cv, .mob-cv');
-  const resumeModal = document.getElementById('resume-modal');
-  const resumeTemplate = document.getElementById('resume-template');
-  const downloadButton = document.getElementById('resume-download-btn');
-  const closeButton = document.getElementById('resume-close-btn');
-  if (!resumeModal || !resumeTemplate) return;
-
-  function openResumeModal() {
-    resumeModal.classList.add('modal-open');
-    resumeModal.setAttribute('aria-hidden', 'false');
-    resumeTemplate.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-    downloadButton?.focus({ preventScroll: true });
-  }
-
-  function closeResumeModal() {
-    resumeModal.classList.remove('modal-open');
-    resumeModal.setAttribute('aria-hidden', 'true');
-    resumeTemplate.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-  }
-
-  resumeButtons.forEach(button => {
-    button.addEventListener('click', event => {
-      event.preventDefault();
-      openResumeModal();
-    });
-  });
-
-  downloadButton?.addEventListener('click', () => {
-    const pdfExporter = window.html2pdf || (typeof html2pdf === 'function' ? html2pdf : null);
-
-    if (!pdfExporter) {
-      const originalText = downloadButton.textContent;
-      downloadButton.textContent = 'PDF tool unavailable';
-      window.setTimeout(() => {
-        downloadButton.textContent = originalText;
-      }, 2200);
-      return;
-    }
-
-    const options = {
-      margin: 0.3,
-      filename: 'Subradeep_Das_Resume.pdf',
-      image: { type: 'jpeg', quality: 0.98 },
-      html2canvas: { scale: 2 },
-      jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
-    };
-
-    pdfExporter().set(options).from(resumeTemplate).save();
-  });
-
-  closeButton?.addEventListener('click', closeResumeModal);
-
-  resumeModal.addEventListener('click', event => {
-    if (event.target === resumeModal) closeResumeModal();
-  });
-
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && resumeModal.classList.contains('modal-open')) {
-      closeResumeModal();
-    }
-  });
-}
-
 function resetHeroProofRail() {
   const proofStrip = document.querySelector('.proof-strip');
   if (!proofStrip || !mobileQuery.matches) return;
@@ -1093,7 +1022,6 @@ initMobileAccordions();
 initCopyButtons();
 initSwipeRails();
 initNotes();
-initResumeModal();
 initAnalyticsEvents();
 loadGitHubStats();
 resetHeroProofRail();

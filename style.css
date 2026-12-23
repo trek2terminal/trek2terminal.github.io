@@ -851,57 +851,6 @@ button{cursor:pointer;font-family:inherit;border:none;background:none}
   justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
 .footer-bar p{font-size:var(--fs-sm);color:var(--txt3)}
 
-.resume-modal{
-  position:fixed;inset:0;z-index:3000;
-  display:flex;align-items:center;justify-content:center;
-  padding:clamp(14px,3vw,30px);background:rgba(0,0,0,.78);
-  backdrop-filter:blur(10px);opacity:0;visibility:hidden;
-  pointer-events:none;transition:opacity .28s var(--ease),visibility .28s var(--ease)}
-.resume-modal.modal-open{opacity:1;visibility:visible;pointer-events:auto}
-.resume-modal-panel{
-  width:min(960px,100%);max-height:90vh;overflow-y:auto;
-  border-radius:var(--r);background:var(--card);
-  border:1px solid var(--bdr-h);box-shadow:var(--glow);
-  padding:clamp(14px,2vw,22px)}
-.resume-modal-actions{
-  position:sticky;top:0;z-index:1;
-  display:flex;align-items:center;justify-content:space-between;
-  gap:14px;flex-wrap:wrap;margin:-2px -2px 16px;
-  padding:8px 2px 14px;background:var(--card);
-  border-bottom:1px solid var(--bdr)}
-.resume-modal-actions h2{font-family:'Syne',sans-serif;
-  font-size:var(--fs-md);font-weight:800}
-.resume-modal-buttons{display:flex;gap:10px;flex-wrap:wrap}
-.resume-modal-buttons .btn-primary,
-.resume-modal-buttons .btn-outline{min-height:40px;padding:10px 18px}
-.resume-doc{
-  font-family:'Outfit',sans-serif;color:#1a1a1a;background:#fff;
-  max-width:800px;margin:0 auto;padding:40px;
-  display:none}
-#resume-modal.modal-open .resume-doc{display:block}
-.resume-doc .resume-header{text-align:center;margin-bottom:20px;
-  border-bottom:2px solid #00d4ff;padding-bottom:14px}
-.resume-doc .resume-header h1{font-family:'Syne',sans-serif;
-  font-size:28px;font-weight:800;margin-bottom:4px}
-.resume-doc .resume-role{font-size:14px;color:#555;margin-bottom:6px}
-.resume-doc .resume-contact{font-size:11px;color:#777;line-height:1.5;
-  overflow-wrap:anywhere}
-.resume-doc .resume-section{margin-bottom:18px}
-.resume-doc .resume-section h2{font-family:'Syne',sans-serif;
-  font-size:14px;font-weight:800;text-transform:uppercase;
-  letter-spacing:1px;color:#00aacc;margin-bottom:8px;
-  border-bottom:1px solid #ddd;padding-bottom:4px}
-.resume-doc .resume-item{margin-bottom:10px}
-.resume-doc .resume-item-head{display:flex;justify-content:space-between;
-  gap:16px;font-size:13px;margin-bottom:2px}
-.resume-doc .resume-item-sub{font-size:12px;color:#666;margin-bottom:4px;
-  font-style:italic}
-.resume-doc .resume-item-compact{display:flex;justify-content:space-between;
-  gap:16px;font-size:12px;margin-bottom:4px}
-.resume-doc .resume-section p,
-.resume-doc .resume-section li{font-size:12px;color:#333;line-height:1.6}
-.resume-doc .resume-section ul{padding-left:18px;margin-top:4px}
-
 .mobile-disclosure,
 .mobile-bottom-nav,
 .mobile-recruiter-snapshot,
@@ -1070,14 +1019,6 @@ button{cursor:pointer;font-family:inherit;border:none;background:none}
 @media(max-width:540px){
   .container{max-width:100%;padding:0 20px}
   .now-inner{flex-direction:column;align-items:flex-start;gap:12px}
-  .resume-modal-panel{padding:12px}
-  .resume-modal-actions{position:static}
-  .resume-modal-buttons{width:100%}
-  .resume-modal-buttons .btn-primary,
-  .resume-modal-buttons .btn-outline{width:100%;justify-content:center}
-  .resume-doc{padding:24px 18px}
-  .resume-doc .resume-item-head,
-  .resume-doc .resume-item-compact{flex-direction:column;gap:2px}
   .hero-inner{padding-bottom:48px}
   .hero-badge,.hero-name,.hero-subtitle,.hero-desc,.hero-ctas,.hero-stats{
     max-width:min(100%,360px)}
@@ -2399,6 +2340,24 @@ button{cursor:pointer;font-family:inherit;border:none;background:none}
 [data-theme="light"] .section-supporting--process .proc-extra,
 [data-theme="light"] .section-supporting--notes .note-card{
   background:rgba(255,255,255,.72);
+}
+
+@media(min-width:1024px){
+  .section-supporting > .container,
+  #workflow > .container,
+  .section-featured--experience > .container{
+    max-width:var(--mw);
+  }
+
+  .section-featured--experience .timeline{
+    max-width:100%;
+    margin:0;
+    padding-left:0;
+  }
+
+  .section-featured--experience .tl-dot{
+    left:-6px;
+  }
 }
 
 @media(max-width:1180px){
