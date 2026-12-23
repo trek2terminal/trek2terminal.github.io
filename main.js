@@ -305,7 +305,7 @@ function startRotation() {
   roleRotationStarted = true;
 
   const roles = [
-    'Project Coordinator | Smart Metering | Python & ML'
+    'ECE Engineer | Python & ML | Project Coordination'
   ];
   const role = document.getElementById('rotating-role');
   if (!role || prefersReducedMotion) return;
